@@ -29,3 +29,13 @@ Volley 1.2.1, Glide 4.16.0, RecyclerView 1.4.0, Material Components 1.12.0.
 La línea de estado muestra "Cargando…", la cantidad de resultados, "Sin resultados" o el error (tiempo agotado, sin conexión, 401/403, error del servidor, JSON inválido). Tocándola se vuelve a consultar.
 
 Autor: Emerson Jahir Guerrero Olaya · Sistemas Móviles y Ubicuos · UTEQ
+
+## Capturas
+
+| Revistas | Ediciones | Artículos |
+|---|---|---|
+| <img src="01_revistas.jpg" width="220"> | <img src="02_ediciones.jpg" width="220"> | <img src="03_articulos.jpg" width="220"> |
+
+| Resumen del artículo | Vista HTML |
+|---|---|
+| <img src="04_resumen.jpg" width="220"> | <img src="05_html.jpg" width="220"> |
